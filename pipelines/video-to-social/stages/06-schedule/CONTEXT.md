@@ -14,7 +14,7 @@
 | Artifact | Location | Format |
 |----------|----------|--------|
 | Calendar | output/[batch]/calendar.md | Date, platform, clip, copy file |
-| Posting instructions | <project>/finalcut/[batch]/POSTING.md on Daniel's Mac | Order, dates, platform settings, for Daniel to post manually |
+| Posting instructions | Marketing/Video Content/finalcut/[batch]/POSTING.md | Order, dates, platform settings, for Daniel to post manually |
 
 ## Check
 Daniel approves before anything is published.

@@ -13,7 +13,7 @@ Edited in Editroom. Sequence 1080x1920, 30 fps. Original sound, loudness -14 LUF
 | 19 | ca64ffd4 | 39 | 4 | |
 | 23 | 0606fab1 (#001) | 9.5 | 4 | jacket bench test |
 | 27 | 0606fab1 | 18 | 4 | full firing, 1 s fade out |
-Exports: PROJECTS/008 L Festivals/finalcut/2026-12-15-laser-jacket-bts/01-from-bench-to-beam-1080x1920.mp4 (IG / TikTok / Shorts) and -linkedin-4x5.mp4 (1080x1350).
+Exports: Marketing/Video Content/finalcut/2026-12-15-laser-jacket-bts/01-from-bench-to-beam-1080x1920.mp4 (IG / TikTok / Shorts) and -linkedin-4x5.mp4 (1080x1350).
 No music or captions yet: Daniel to decide.
 
 ## 02 Three jackets, one rail / 03 First light in the fog
