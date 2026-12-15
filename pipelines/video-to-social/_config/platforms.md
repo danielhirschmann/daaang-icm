@@ -16,3 +16,8 @@ Approval: Daniel reviews and confirms every post before it goes live. Daniel pos
 
 ## Scheduling tool
 None yet. Phase 2.
+
+## Sound (Daniel, 2026-12-15)
+- No original audio from BTS footage (no voices, no background). Export videos silent.
+- Music: the song the piece was made for, added in-app from the platform's licensed library. Laser jacket = Lorde "Man of the Year"; LED jacket = Lorde "David". Never embed commercial music in our exports.
+- LinkedIn has no music library: post silent, or Daniel supplies licensed audio.

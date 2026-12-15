@@ -1,8 +1,9 @@
 ---
 clip: 01-from-bench-to-beam
-status: draft, awaiting Daniel's approval
-video_linkedin: Marketing/Video Content/finalcut/2026-12-15-laser-jacket-bts/01-from-bench-to-beam-linkedin-4x5.mp4
-video_vertical: Marketing/Video Content/finalcut/2026-12-15-laser-jacket-bts/01-from-bench-to-beam-1080x1920.mp4
+status: draft, Daniel will edit before posting
+sound: video is silent. On TikTok / Instagram add Lorde "Man of the Year" from the in-app sound library.
+video_linkedin: Marketing/Video Content/finalcut/2026-12-15-laser-jacket-bts/01-from-bench-to-beam-linkedin-4x5-silent.mp4
+video_vertical: Marketing/Video Content/finalcut/2026-12-15-laser-jacket-bts/01-from-bench-to-beam-1080x1920-silent.mp4
 ---
 # 01 From bench to beam
 
