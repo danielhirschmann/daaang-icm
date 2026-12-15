@@ -18,7 +18,7 @@ Huge thanks to Mike Harrison and Leslie Padoll, and to Lorde for trusting us.
 #bts #lorde #creativetech #laserjacket #wearabletech #electronicsengineering
 
 ## Instagram / TikTok
-From workbench to wall of light. Every laser wired by hand for Lorde's Man of the Year jacket 🔴 #bts #lorde #laserjacket #creativetech #wearabletech
+From workbench to wall of light. Every laser wired by hand for Lorde's Man of the Year jacket :-) #bts #lorde #laserjacket #creativetech #wearabletech
 
 ## YouTube Shorts
 Title: Making Lorde's laser jacket: from bench to beam
