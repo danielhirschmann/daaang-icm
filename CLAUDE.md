@@ -1,6 +1,6 @@
 # CLAUDE.md: entry file for this workspace
 
-This folder is the business context workspace for [BUSINESS NAME], built on ICM (Interpretable Context Methodology): the folder structure tells you what to read and when.
+This folder is the business context workspace for Daniel Hirschmann (content is about him personally and his collaborative experiential work), built on ICM (Interpretable Context Methodology): the folder structure tells you what to read and when.
 
 ## Where am I
 - **brand/**: who we are, how we sound, what we care about, how we work, past work. Stable "factory" material. Read only the file a task needs.
