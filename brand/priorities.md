@@ -16,4 +16,5 @@ Creating meaningful experiential moments for audiences. Technology is a medium f
 
 ## Off-limits
 - Somerset House / FAM Studios magic installations: embargoed until Daniel says otherwise.
+- Lorde Lititz full-show recording (008 L Festivals/Video): never use.
 - [PLACEHOLDER: other topics, clients, details never to publish]

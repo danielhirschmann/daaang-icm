@@ -5,7 +5,7 @@ Source: PROJECTS/008 L Festivals/Documentation/Good Photos/ (80 clips, iPhone, m
 Contact sheets (4 frames per clip, numbered): PROJECTS/008 L Festivals/working/_contact-sheets/
 Clip numbers below match list.txt in that folder (alphabetical order).
 
-Not in this batch, pending Daniel's decision: Video/LORDE NO TC_LITITZ_3JUN SHOW.mp4 (full show), Video/Safety Briefing/*.
-Excluded: Video/Test Content (laser timing content, 120x90 pixel maps, not footage).
+Excluded (Daniel, 2026-12-15): Video/LORDE NO TC_LITITZ_3JUN SHOW.mp4 (cannot be used), Video/Safety Briefing/* (ignore), Video/Test Content (laser timing content, not footage).
+People: garden tests = Daniel's son (do not name in public copy unless Daniel says); studio tests = tailor Leslie Padoll (credited collaborator).
 
 Status: awaiting Daniel's confirmation.
