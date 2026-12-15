@@ -18,7 +18,8 @@ ArtCraft (AI image/video generation) is optional, only for generated extras such
 | Artifact | Location | Format |
 |----------|----------|--------|
 | Edit spec | output/[batch]/edit-spec.md | Per clip settings |
-| Rendered clips | [PLACEHOLDER: export folder] | Video files |
+| Edit projects | <project>/working/ on Daniel's Mac | Editroom project, rough cuts |
+| Finished clips | <project>/finalcut/[batch]/[clip]-[platform].mp4 on Daniel's Mac | Exported video per platform |
 
 ## Check
 Daniel reviews the cuts.

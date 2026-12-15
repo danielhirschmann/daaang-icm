@@ -18,6 +18,7 @@
 | Artifact | Location | Format |
 |----------|----------|--------|
 | Post drafts | output/[batch]/[clip]-[platform].md | Copy + hashtags + CTA |
+| Approved copy | <project>/finalcut/[batch]/[clip]-[platform].md on Daniel's Mac | Copy next to its video, once approved |
 
 ## Check
 Daniel approves copy.

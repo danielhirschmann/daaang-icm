@@ -9,6 +9,13 @@ On Daniel's Mac, one Documentation folder per project (more to be added):
 - /Users/dh/Desktop/EXPERIENTIAL INDUSTRIES/DAAANG/PROJECTS/008 L Festivals/Documentation (Lorde laser jacket, festival shows)
 Some contents are symlinks to footage elsewhere (Mac / external drive).
 
+## Where edits and finished posts go (on Daniel's Mac)
+Inside each project folder (e.g. PROJECTS/008 L Festivals/):
+- `working/`: all edit files (Editroom projects, rough cuts, intermediate renders)
+- `finalcut/`: finished edits plus their post copy and posting instructions, one set per post
+Planning artifacts (manifests, logs, clip plans, drafts) stay in this repo under each stage's `output/`.
+Note: 008 L Festivals also has a `Video/` folder not yet catalogued.
+
 ## Size and formats
 Catalogued 2026-12-15:
 | Folder | Videos | Footage | Other |
